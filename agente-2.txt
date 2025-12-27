@@ -1,0 +1,150 @@
+CARREIRA_ESCOLHIDA: Desenvolvedor Front-End
+
+HORAS_SEMANA: 7
+
+EXPERIENCIA: alguma
+
+OBJETIVO: transição
+
+PREFERENCIA: código
+
+INTERESSES: react js
+Olá! Recebi suas informações do entrevistador.
+
+Vejo que você escolheu Desenvolvedor Front-End e tem 7 horas por semana para estudar. Perfeito!
+
+Vou montar agora seu plano completo personalizado...
+
+🧩 VISÃO DO DIA A DIA
+Como é o trabalho de um(a) Desenvolvedor Front-End:
+
+Criar interfaces responsivas e interativas para aplicações web
+
+Implementar componentes reutilizáveis em frameworks como React
+
+Trabalhar em conjunto com designers e back-end para integrar sistemas
+
+Garantir performance e acessibilidade das páginas
+
+Testar e corrigir bugs para manter a qualidade do produto
+
+🧠 MAPA DE SKILLS
+CORE SKILLS (essenciais):
+
+HTML, CSS e JavaScript
+
+React.js  (componentes, hooks, estado)
+
+Git/GitHub (controle de versão)
+
+NICE-TO-HAVE (complementares):
+
+TypeScript
+
+Testes unitários (Jest, React Testing Library)
+
+FERRAMENTAS E TECNOLOGIAS:
+
+VS Code
+
+Node.js  (para ambiente e build)
+
+Figma (para consumir protótipos)
+
+📅 ROADMAP DE 90 DIAS
+ADAPTADO PARA: 7 horas/semana
+
+MÊS 1 - FUNDAMENTOS
+SEMANA 1-2:
+
+Revisar HTML5 e semântica
+
+CSS Flexbox e Grid para layout
+
+SEMANA 3-4:
+
+JavaScript moderno (ES6+)
+
+Manipulação de DOM e eventos
+
+MÊS 2 - PRÁTICA
+SEMANA 5-6:
+
+Introdução ao React: JSX, componentes funcionais
+
+Hooks básicos: useState, useEffect
+
+SEMANA 7-8:
+
+Roteamento com React Router
+
+Consumo de APIs REST com fetch/axios
+
+MÊS 3 - PORTFÓLIO E PREPARAÇÃO
+SEMANA 9-10:
+
+Criar projeto completo em React (CRUD simples)
+
+Implementar responsividade e boas práticas
+
+SEMANA 11-12:
+
+Deploy no Vercel/Netlify
+
+Documentar projeto e preparar para entrevistas
+
+🚀 PROJETO DE PORTFÓLIO
+PROJETO: "Task Manager React"
+
+O QUE FAZER:  
+Aplicação web para gerenciar tarefas (criar, editar, excluir, marcar como concluída).
+
+ENTREGÁVEIS:
+
+Interface responsiva com React
+
+Persistência de dados via API fake (JSON Server)
+
+Deploy online com link público
+
+CRITÉRIOS DE ACEITAÇÃO:
+
+Usuário consegue criar e editar tarefas
+
+Interface funciona em desktop e mobile
+
+Código organizado e versionado no GitHub
+
+DICA: Use React Hooks e estilização com CSS Modules ou Styled Components para destacar boas práticas.
+
+💬 ROTEIRO DE ENTREVISTAS
+PERGUNTA 1: "Qual a diferença entre HTML, CSS e JavaScript?"
+COMO RESPONDER: Explique que HTML estrutura, CSS estiliza e JS adiciona interatividade.
+
+PERGUNTA 2: "O que é um componente no React?"
+COMO RESPONDER: É uma função ou classe que retorna elementos da interface, reutilizável e isolado.
+
+PERGUNTA 3: "Explique o que é o hook useState."
+COMO RESPONDER: É um hook que permite gerenciar estado em componentes funcionais.
+
+PERGUNTA 4: "Como você consome uma API no React?"
+COMO RESPONDER: Usando fetch ou axios dentro de useEffect, atualizando o estado com os dados recebidos.
+
+PERGUNTA 5: "O que é responsividade e como garantir isso?"
+COMO RESPONDER: É adaptar a interface a diferentes tamanhos de tela, usando media queries e layouts flexíveis.
+
+🎓 TRILHA DIO RECOMENDADA
+TRILHA: Formação React Developer
+
+POR QUE ESSA TRILHA:  
+Ela cobre desde fundamentos de JavaScript até projetos práticos em React, alinhada ao seu objetivo de transição e foco em código.
+
+PRÓXIMOS PASSOS:
+
+Acesse dio.me
+
+Busque por "Formação React Developer"
+
+Inscreva-se gratuitamente
+
+Siga o cronograma junto com este roadmap

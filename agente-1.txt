@@ -1,0 +1,73 @@
+📊 ANÁLISE E SUGESTÃO
+Com base no seu perfil, identifiquei 3 carreiras muito promissoras:
+
+════════════════════════════════════════════════════════════
+🥇 1º LUGAR: Desenvolvedor Web Full Stack – 18/20
+════════════════════════════════════════════════════════════
+
+💡 Por que combina com você:  
+Você já tem experiência com HTML, CSS e JavaScript, além de interesse declarado em desenvolvimento web. Seu perfil mostra afinidade com código e você já atuou como instrutor de informática, o que facilita aprender e aplicar novos conceitos.
+
+⚖️ O que esperar:  
+Vantagens:
+
+Caminho claro para o mercado com alta demanda
+
+Evolução rápida até nível júnior com dedicação semanal
+
+Possibilidade de integrar IA em projetos web
+
+Desafios:
+
+Constante atualização de frameworks e ferramentas
+
+Necessidade de prática contínua em projetos reais
+
+📈 Mercado:  
+Desenvolvimento web é uma das áreas mais aquecidas, com oportunidades em empresas de todos os portes. A demanda varia por região e experiência, mas é globalmente forte.
+
+════════════════════════════════════════════════════════════
+🥈 2º LUGAR: Cientista de Dados / Engenheiro de IA – 16/20
+════════════════════════════════════════════════════════════
+
+💡 Por que combina com você:  
+Seu interesse em inteligência artificial e lógica de programação mostra que você gosta de entender sistemas complexos. Sua base em programação e eletrônica pode ajudar na compreensão de algoritmos e aplicações práticas.
+
+⚖️ O que esperar:  
+Vantagens:
+
+Área de ponta, com grande valorização
+
+Possibilidade de unir programação com análise de dados e IA
+
+Desafios:
+
+Ramp-up mais longo até júnior (estatística, matemática aplicada)
+
+Necessidade de aprender ferramentas específicas (Python, TensorFlow, etc.)
+
+📈 Mercado:  
+IA e ciência de dados estão em expansão acelerada, mas exigem maior tempo de estudo. A demanda é alta, variando por região e nível de especialização.
+
+════════════════════════════════════════════════════════════
+🥉 3º LUGAR: Analista de Infraestrutura / Suporte Avançado – 14/20
+════════════════════════════════════════════════════════════
+
+💡 Por que combina com você:  
+Sua experiência em montagem e manutenção de computadores, além de eletrônica aplicada, pode ser aproveitada em infraestrutura e suporte técnico.
+
+⚖️ O que esperar:  
+Vantagens:
+
+Aproveitamento direto da sua experiência prévia
+
+Entrada relativamente rápida no mercado
+
+Desafios:
+
+Menor foco em código (comparado às outras opções)
+
+Evolução para cargos mais estratégicos exige certificações
+
+📈 Mercado:  
+Infraestrutura e suporte são essenciais em qualquer empresa. A demanda é constante, mas varia conforme a região e o nível de especialização.
